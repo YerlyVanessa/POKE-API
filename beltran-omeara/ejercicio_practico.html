@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex - Ejercicio Práctico Async/Await</title> 
+    <link rel="stylesheet" href="estilos.css"> 
+    
+    </head>
+<body>
+    <div class="search-container">
+        <h1 class="titulo">Pokédex Mejorada (Búsqueda por Nombre o ID)</h1>
+        <div class="search-actions">
+            <input type="text" id="inputPokemon" class="search-input" placeholder="Escribe Nombre o ID (ej: pikachu o 25)">
+            <button id="btnBuscar" class="search-button">Buscar Pokémon</button>
+        </div>
+        <div id="statusMessage" class="message-box"></div> 
+    </div>
+
+    <section class="card" id="pokemonCard">
+        <h2 class="titulo" id="cardTitle">Cargando...</h2> 
+        
+        <div class="pokemon-display">
+            <h3 id="result_name" class="pokemon-name"></h3> 
+            <img class="pokemon-img" src="" id="result_img" alt="Imagen del Pokémon">
+        </div>
+
+        <div class="info-adicional">
+            <p><strong>ID:</strong> <span id="result_id">---</span></p>
+            <p><strong>Altura:</strong> <span id="result_height">---</span></p>
+            <p><strong>Peso:</strong> <span id="result_weight">---</span></p>
+            
+            <p><strong>Habilidades:</strong></p>
+            <ul id="result_abilities">
+                <li>---</li>
+                </ul>
+        </div>
+        </section>
+    
+    <script src="ejercicio_practico.js"></script> 
+</body>
+</html>
